@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Purulia Bus Guide — Services &amp; Timetable</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Top Header: GREET + What is your destination? on left, Hamburger + *Purulia v on right -->
+    <header class="top-header">
+      <div class="header-left">
+        <div class="greet-row">
+          <span id="greetingText" class="greet-badge">Good Afternoon!</span>
+          <span id="adminHeaderBadge" class="admin-pill hidden">Admin Mode</span>
+        </div>
+        <h1 class="header-question">What is your destination?</h1>
+      </div>
+
+      <div class="header-right">
+        <button id="menuToggleBtn" class="icon-btn" aria-label="Open menu" title="Menu">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+        </button>
+
+        <div class="hub-select-wrap">
+          <span class="hub-star" aria-hidden="true">*</span>
+          <select id="hubSelector" class="hub-select" aria-label="Select primary hub">
+            <option value="Purulia" selected>Purulia</option>
+            <option value="from_purulia">From Purulia</option>
+            <option value="to_purulia">To Purulia</option>
+            <option value="All">All Routes</option>
+          </select>
+        </div>
+      </div>
+    </header>
+
+    <!-- Slide-out / Dropdown Hamburger Menu -->
+    <div id="drawerBackdrop" class="drawer-backdrop hidden"></div>
+    <aside id="navDrawer" class="nav-drawer hidden" aria-label="Quick navigation">
+      <div class="drawer-header">
+        <div>
+          <strong>Purulia Bus Guide</strong>
+          <p class="muted-text">From / To Purulia Timetable</p>
+        </div>
+        <button id="closeDrawerBtn" class="icon-btn" aria-label="Close menu">&times;</button>
+      </div>
+      <nav class="drawer-links">
+        <button class="drawer-link" data-nav="search">Search Buses</button>
+        <button class="drawer-link" data-nav="routes">Full Timetable Directory</button>
+        <button class="drawer-link" data-action="open-tracker">Track Live Bus</button>
+        <button class="drawer-link" data-action="open-quick-search">Quick Search &amp; Popular Routes</button>
+        <button class="drawer-link" data-action="open-guides">Guide Videos &amp; Stand Info</button>
+        <button class="drawer-link" data-action="open-suggestions">Your Suggestions</button>
+        <hr />
+        <button class="drawer-link accent" data-nav="account" id="drawerAdminLink">Admin Panel / Login</button>
+      </nav>
+      <div class="drawer-footer">
+        <p><strong>Purulia Main Bus Stand</strong></p>
+        <p class="muted-text">Ranchi More &amp; Gobindapur Stand Helpline: 03252-222410</p>
+      </div>
+    </aside>
+
+    <!-- Main Content Views -->
+    <main class="main-content">
+      <!-- VIEW 1: SEARCH -->
+      <section id="view-search" class="view active">
+        <form id="searchForm" class="search-card" autocomplete="off">
+          <div class="from-to-row">
+            <div class="place-box">
+              <label for="fromInput" class="place-pill">From</label>
+              <input
+                id="fromInput"
+                type="text"
+                list="placesList"
+                placeholder="Choose your starting point"
+              />
+              <span class="place-hint">Choose your starting point</span>
+            </div>
+
+            <button
+              type="button"
+              id="swapBtn"
+              class="swap-btn"
+              aria-label="Swap From and To"
+              title="Swap From and To"
+            >
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 9h15l-3.5-3.5" />
+                <path d="M20 15H5l3.5 3.5" />
+              </svg>
+            </button>
+
+            <div class="place-box right">
+              <label for="toInput" class="place-pill">To</label>
+              <input
+                id="toInput"
+                type="text"
+                list="placesList"
+                placeholder="Choose destination"
+              />
+              <span class="place-hint">Choose destination</span>
+            </div>
+          </div>
+
+          <datalist id="placesList"></datalist>
+
+          <div class="filters-row">
+            <div class="filter-field">
+              <label for="busTypeSelect" class="sr-only">Select Bus Type</label>
+              <select id="busTypeSelect" class="clean-select">
+                <option value="All">Select Bus Type</option>
+                <option value="AC Seater">AC Seater</option>
+                <option value="AC Sleeper">AC Sleeper</option>
+                <option value="Non-AC Express">Non-AC Express</option>
+                <option value="Ordinary / Local">Ordinary / Local</option>
+                <option value="Mini Bus">Mini Bus</option>
+                <option value="SBSTC">SBSTC Govt.</option>
+                <option value="NBSTC">NBSTC Govt.</option>
+              </select>
+            </div>
+
+            <div class="filter-field date-field">
+              <label for="journeyDateInput" class="date-label">Journey Date</label>
+              <input id="journeyDateInput" type="date" class="clean-date" />
+            </div>
+          </div>
+
+          <div class="search-btn-row">
+            <button type="submit" class="search-primary-btn">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round">
+                <circle cx="11" cy="11" r="7" />
+                <line x1="20" y1="20" x2="16.5" y2="16.5" />
+              </svg>
+              <span>SEARCH BUSES</span>
+            </button>
+            <button type="button" id="resetSearchBtn" class="clear-link-btn" title="Show all Purulia buses">Reset</button>
+          </div>
+        </form>
+
+        <!-- 2x2 Quick Action Grid -->
+        <div class="action-grid" aria-label="Quick features">
+          <button type="button" id="cardTrackLive" class="action-card">
+            <div class="action-icon tracker-icon" aria-hidden="true">
+              <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                <circle cx="24" cy="22" r="15" stroke="currentColor" stroke-width="2.4" />
+                <path d="M12 31c-2.5 1.8-4 4-4 6 0 3.5 7.2 6 16 6s16-2.5 16-6c0-2-1.5-4.2-4-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                <rect x="16" y="14" width="16" height="14" rx="3" stroke="currentColor" stroke-width="2.2" fill="var(--surface)" />
+                <line x1="16" y1="22" x2="32" y2="22" stroke="currentColor" stroke-width="1.8" />
+                <circle cx="19.5" cy="25" r="1.4" fill="currentColor" />
+                <circle cx="28.5" cy="25" r="1.4" fill="currentColor" />
+                <circle cx="36" cy="12" r="4" fill="#ef4444" />
+              </svg>
+            </div>
+            <div class="action-title">TRACK LIVE BUS</div>
+            <div class="action-sub">Real-time location</div>
+          </button>
+
+          <button type="button" id="cardAddRoute" class="action-card">
+            <div class="action-icon route-icon" aria-hidden="true">
+              <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                <path d="M10 34c8-2 10-8 14-14 4-6 8-8 14-8" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-dasharray="4 4" />
+                <circle cx="10" cy="34" r="4" fill="currentColor" />
+                <circle cx="38" cy="12" r="6" fill="var(--accent)" />
+                <path d="M38 9v6M35 12h6" stroke="#fff" stroke-width="2" stroke-linecap="round" />
+              </svg>
+            </div>
+            <div class="action-title">Add a route</div>
+            <div class="action-sub">QUICK SEARCH</div>
+          </button>
+
+          <button type="button" id="cardGuideVideos" class="action-card">
+            <div class="action-icon play-icon" aria-hidden="true">
+              <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                <rect x="8" y="11" width="32" height="24" rx="5" stroke="currentColor" stroke-width="2.4" fill="var(--surface)" />
+                <polygon points="21,17 31,23 21,29" fill="var(--accent)" />
+              </svg>
+            </div>
+            <div class="action-title">GUIDE Videos</div>
+            <div class="action-sub">Let's Learn together</div>
+          </button>
+
+          <button type="button" id="cardSuggestions" class="action-card">
+            <div class="namaste-pill">Namaste</div>
+            <div class="action-title">Your Suggestions</div>
+            <div class="action-sub">Help-Us</div>
+          </button>
+        </div>
+
+        <!-- Live Search / Purulia Timetable Results -->
+        <section class="results-section" id="searchResultsSection">
+          <div class="section-bar">
+            <div>
+              <h2 id="resultsHeading">Purulia Bus Services</h2>
+              <p id="resultsSummary" class="muted-text">Showing all buses from &amp; to Purulia</p>
+            </div>
+            <div class="chip-group" role="tablist" aria-label="Quick direction filter">
+              <button type="button" class="filter-chip active" data-dir="all">All</button>
+              <button type="button" class="filter-chip" data-dir="from_purulia">From Purulia</button>
+              <button type="button" class="filter-chip" data-dir="to_purulia">To Purulia</button>
+            </div>
+          </div>
+
+          <div id="searchBusList" class="bus-list"></div>
+        </section>
+      </section>
+
+      <!-- VIEW 2: ROUTES (Complete Timetable Directory) -->
+      <section id="view-routes" class="view">
+        <div class="panel-header">
+          <div>
+            <h2>Purulia Bus Timetable</h2>
+            <p class="muted-text">Complete schedule of services departing from &amp; arriving at Purulia</p>
+          </div>
+          <div class="panel-actions">
+            <button type="button" id="printTimetableBtn" class="outline-btn">Print Schedule</button>
+            <button type="button" id="routesAdminAddBtn" class="primary-sm-btn hidden">+ Add Bus</button>
+          </div>
+        </div>
+
+        <div class="timetable-controls">
+          <input
+            id="routesSearchInput"
+            type="search"
+            class="search-input"
+            placeholder="Filter by bus name, destination, via stop, or number..."
+          />
+          <select id="routesDirFilter" class="clean-select compact">
+            <option value="all">All Directions</option>
+            <option value="from_purulia">From Purulia</option>
+            <option value="to_purulia">To Purulia</option>
+          </select>
+          <select id="routesTypeFilter" class="clean-select compact">
+            <option value="All">All Types</option>
+            <option value="AC Seater">AC Seater</option>
+            <option value="AC Sleeper">AC Sleeper</option>
+            <option value="Non-AC Express">Non-AC Express</option>
+            <option value="Ordinary / Local">Ordinary / Local</option>
+            <option value="Mini Bus">Mini Bus</option>
+          </select>
+          <select id="routesSortSelect" class="clean-select compact">
+            <option value="departure">Sort: Departure Time</option>
+            <option value="fare_asc">Sort: Fare (Low–High)</option>
+            <option value="fare_desc">Sort: Fare (High–Low)</option>
+          </select>
+        </div>
+
+        <div class="timetable-table-wrap">
+          <table class="timetable-table">
+            <thead>
+              <tr>
+                <th>Time</th>
+                <th>Bus Service</th>
+                <th>Route (From → To)</th>
+                <th>Type</th>
+                <th>Fare</th>
+                <th>Days</th>
+                <th>Status</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody id="timetableBody"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- VIEW 3: ACCOUNT / ADMIN MANAGEMENT -->
+      <section id="view-account" class="view">
+        <!-- Admin Login Card -->
+        <div id="adminLoginCard" class="auth-card">
+          <div class="auth-header">
+            <div class="avatar-circle">A</div>
+            <div>
+              <h2>Admin Portal</h2>
+              <p class="muted-text">Sign in to insert, modify, or export Purulia bus timetables</p>
+            </div>
+          </div>
+
+          <form id="adminLoginForm" class="stack-form">
+            <label>
+              <span>Username</span>
+              <input id="loginUsername" type="text" value="admin" required />
+            </label>
+            <label>
+              <span>Password</span>
+              <input id="loginPassword" type="password" placeholder="Enter admin password" required />
+            </label>
+            <div id="loginError" class="form-error hidden"></div>
+            <button type="submit" class="search-primary-btn full-width">Sign In as Admin</button>
+          </form>
+
+          <div class="demo-hint">
+            Default admin credentials: <code>admin</code> / <code>purulia123</code>. In static GitHub Pages mode, edits save to this browser's local storage and can be exported as <code>buses.json</code>.
+          </div>
+        </div>
+
+        <!-- Admin Dashboard (visible when authenticated) -->
+        <div id="adminDashboard" class="hidden">
+          <div class="panel-header">
+            <div>
+              <h2>Admin Control Center</h2>
+              <p class="muted-text">Signed in as <strong id="adminDisplayName">Admin</strong> (Static Browser Storage)</p>
+            </div>
+            <div class="panel-actions">
+              <button type="button" id="openNewBusModalBtn" class="primary-sm-btn">+ Insert New Bus</button>
+              <button type="button" id="exportBusesJsonBtn" class="outline-btn" title="Download updated buses.json for GitHub Pages">Export JSON</button>
+              <button type="button" id="resetLocalDataBtn" class="outline-btn danger" title="Clear browser edits and reload data/buses.json">Reset Data</button>
+              <button type="button" id="changePassBtn" class="outline-btn">Password</button>
+              <button type="button" id="adminLogoutBtn" class="outline-btn danger">Sign Out</button>
+            </div>
+          </div>
+
+          <div class="stats-row" id="adminStatsRow"></div>
+
+          <div class="admin-tabs">
+            <button type="button" class="admin-tab active" data-admin-tab="buses">Manage Bus Timetables</button>
+            <button type="button" class="admin-tab" data-admin-tab="suggestions">
+              User Suggestions <span id="suggestionCountBadge" class="count-badge">0</span>
+            </button>
+          </div>
+
+          <!-- Admin Buses Tab -->
+          <div id="adminTabBuses" class="admin-tab-panel">
+            <div class="admin-toolbar">
+              <input id="adminBusFilter" type="search" class="search-input" placeholder="Search buses to edit or update..." />
+            </div>
+            <div id="adminBusList" class="admin-bus-list"></div>
+          </div>
+
+          <!-- Admin Suggestions Tab -->
+          <div id="adminTabSuggestions" class="admin-tab-panel hidden">
+            <div id="adminSuggestionsList" class="suggestions-list"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Sticky Bottom Navigation Bar -->
+    <nav class="bottom-nav" aria-label="Primary navigation">
+      <button type="button" class="bottom-nav-item active" data-nav="search">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M3 10.5L12 3l9 7.5" />
+          <path d="M5 9.5V20a1 1 0 0 0 1 1h4v-6h4v6h4a1 1 0 0 0 1-1V9.5" />
+        </svg>
+        <span>Search</span>
+      </button>
+
+      <button type="button" class="bottom-nav-item" data-nav="routes">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M6 19c0-3 4-4 6-6s6-3 6-6c0-2-2-3-5-3" />
+          <circle cx="6" cy="19" r="2" />
+          <circle cx="13" cy="4" r="2" />
+        </svg>
+        <span>Routes</span>
+      </button>
+
+      <button type="button" class="bottom-nav-item" data-nav="account">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="12" r="9" />
+          <circle cx="12" cy="9.5" r="2.8" />
+          <path d="M7.2 18.2c1.2-2.2 3-3.2 4.8-3.2s3.6 1 4.8 3.2" />
+        </svg>
+        <span>Account</span>
+      </button>
+    </nav>
+  </div>
+
+  <!-- MODALS -->
+  <div id="modalOverlay" class="modal-overlay hidden" role="dialog" aria-modal="true">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h3 id="modalTitle">Details</h3>
+        <button type="button" id="modalCloseBtn" class="icon-btn" aria-label="Close modal">&times;</button>
+      </div>
+      <div id="modalBody" class="modal-body"></div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+  <script src="./app.js"></script>
+</body>
+</html>

@@ -1,0 +1,902 @@
+[
+  {
+    "id": 1,
+    "bus_name": "SBSTC Purulia–Kolkata Morning Express",
+    "bus_number": "WB-55-SB-101",
+    "operator": "SBSTC",
+    "bus_type": "Non-AC Express",
+    "origin": "Purulia",
+    "destination": "Kolkata (Esplanade)",
+    "via": "Hura, Bankura, Durgapur, Dankuni",
+    "departure_time": "05:15",
+    "arrival_time": "12:00",
+    "duration": "6h 45m",
+    "fare": 265,
+    "days_of_week": "Daily",
+    "contact_number": "03252-222410",
+    "status": "Running",
+    "live_location": "Crossed Bankura Gobindanagar Stand",
+    "stops": [
+      {
+        "stop": "Purulia Bus Stand",
+        "arrival": "05:15",
+        "departure": "05:15",
+        "fare": 0
+      },
+      {
+        "stop": "Hura",
+        "arrival": "05:55",
+        "departure": "05:57",
+        "fare": 35
+      },
+      {
+        "stop": "Bankura",
+        "arrival": "06:50",
+        "departure": "07:00",
+        "fare": 85
+      },
+      {
+        "stop": "Durgapur",
+        "arrival": "08:25",
+        "departure": "08:35",
+        "fare": 145
+      },
+      {
+        "stop": "Dankuni",
+        "arrival": "11:10",
+        "departure": "11:12",
+        "fare": 245
+      },
+      {
+        "stop": "Kolkata (Esplanade)",
+        "arrival": "12:00",
+        "departure": "12:00",
+        "fare": 265
+      }
+    ],
+    "created_at": "2026-12-03 07:37:50",
+    "updated_at": "2026-12-03 07:37:50"
+  },
+  {
+    "id": 2,
+    "bus_name": "Purulia–Kolkata AC Volvo Cruiser",
+    "bus_number": "WB-55-B-4402",
+    "operator": "Royal Cruiser",
+    "bus_type": "AC Seater",
+    "origin": "Purulia",
+    "destination": "Kolkata (Esplanade)",
+    "via": "Bankura, Arambagh, Dankuni",
+    "departure_time": "06:30",
+    "arrival_time": "12:45",
+    "duration": "6h 15m",
+    "fare": 520,
+    "days_of_week": "Daily",
+    "contact_number": "98300-44112",
+    "status": "On Time",
+    "live_location": "Scheduled at Purulia Bus Stand Bay 2",
+    "stops": [
+      {
+        "stop": "Purulia Bus Stand",
+        "arrival": "06:30",
+        "departure": "06:30",
+        "fare": 0
+      },
+      {
+        "stop": "Bankura",
+        "arrival": "07:55",
+        "departure": "08:05",
+        "fare": 160
+      },
+      {
+        "stop": "Arambagh",
+        "arrival": "09:40",
+        "departure": "09:50",
+        "fare": 330
+      },
+      {
+        "stop": "Kolkata (Esplanade)",
+        "arrival": "12:45",
+        "departure": "12:45",
+        "fare": 520
+      }
+    ],
+    "created_at": "2026-12-03 07:37:50",
+    "updated_at": "2026-12-03 07:37:50"
+  },
+  {
+    "id": 17,
+    "bus_name": "Dhanbad–Purulia Morning Link",
+    "bus_number": "JH-10-BN-4120",
+    "operator": "Private",
+    "bus_type": "Non-AC Express",
+    "origin": "Dhanbad",
+    "destination": "Purulia",
+    "via": "Chas, Raghunathpur, Anara",
+    "departure_time": "06:45",
+    "arrival_time": "09:45",
+    "duration": "3h 00m",
+    "fare": 120,
+    "days_of_week": "Daily",
+    "contact_number": "94315-41200",
+    "status": "Delayed",
+    "live_location": "Delayed 15m near Chas More",
+    "stops": [
+      {
+        "stop": "Dhanbad (Bartand)",
+        "arrival": "06:45",
+        "departure": "06:45",
+        "fare": 0
+      },
+      {
+        "stop": "Chas",
+        "arrival": "07:45",
+        "departure": "07:50",
+        "fare": 55
+      },
+      {
+        "stop": "Raghunathpur",
+        "arrival": "08:50",
+        "departure": "08:55",
+        "fare": 85
+      },
+      {
+        "stop": "Purulia Bus Stand",
+        "arrival": "09:45",
+        "departure": "09:45",
+        "fare": 120
+      }
+    ],
+    "created_at": "2026-12-03 07:37:50",
+    "updated_at": "2026-12-03 07:37:50"
+  },
+  {
+    "id": 5,
+    "bus_name": "Shyamoli Kolkata–Purulia AC Express",
+    "bus_number": "WB-04-K-9120",
+    "operator": "Shyamoli",
+    "bus_type": "AC Seater",
+    "origin": "Kolkata (Esplanade)",
+    "destination": "Purulia",
+    "via": "Burdwan, Durgapur, Bankura",
+    "departure_time": "07:00",
+    "arrival_time": "13:10",
+    "duration": "6h 10m",
+    "fare": 510,
+    "days_of_week": "Daily",
+    "contact_number": "98312-91200",
+    "status": "Running",
+    "live_location": "Approaching Durgapur City Centre",
+    "stops": [
+      {
+        "stop": "Kolkata (Esplanade)",
+        "arrival": "07:00",
+        "departure": "07:00",
+        "fare": 0
+      },
+      {
+        "stop": "Burdwan",
+        "arrival": "09:05",
+        "departure": "09:10",
+        "fare": 180
+      },
+      {
+        "stop": "Durgapur",
+        "arrival": "10:15",
+        "departure": "10:25",
+        "fare": 280
+      },
+      {
+        "stop": "Bankura",
+        "arrival": "11:40",
+        "departure": "11:45",
+        "fare": 380
+      },
+      {
+        "stop": "Purulia Bus Stand",
+        "arrival": "13:10",
+        "departure": "13:10",
+        "fare": 510
+      }
+    ],
+    "created_at": "2026-12-03 07:37:50",
+    "updated_at": "2026-12-03 07:37:50"
+  },
+  {
+    "id": 10,
+    "bus_name": "Subarnarekha Inter-State (Purulia–Ranchi)",
+    "bus_number": "JH-01-DL-8840",
+    "operator": "Private",
+    "bus_type": "Non-AC Express",
+    "origin": "Purulia",
+    "destination": "Ranchi",
+    "via": "Kotshila, Jhalda, Muri, Silli",
+    "departure_time": "07:45",
+    "arrival_time": "11:15",
+    "duration": "3h 30m",
+    "fare": 170,
+    "days_of_week": "Daily",
+    "contact_number": "94311-88401",
+    "status": "Running",
+    "live_location": "Crossed Jhalda Checkpost",
+    "stops": [
+      {
+        "stop": "Purulia Bus Stand",
+        "arrival": "07:45",
+        "departure": "07:45",
+        "fare": 0
+      },
+      {
+        "stop": "Kotshila",
+        "arrival": "08:25",
+        "departure": "08:27",
+        "fare": 40
+      },
+      {
+        "stop": "Jhalda",
+        "arrival": "08:55",
+        "departure": "09:00",
+        "fare": 65
+      },
+      {
+        "stop": "Muri",
+        "arrival": "09:30",
+        "departure": "09:35",
+        "fare": 95
+      },
+      {
+        "stop": "Ranchi (Khadgarha)",
+        "arrival": "11:15",
+        "departure": "11:15",
+        "fare": 170
+      }
+    ],
+    "created_at": "2026-12-03 07:37:50",
+    "updated_at": "2026-12-03 07:37:50"
+  },
+  {
+    "id": 6,
+    "bus_name": "Manbhum Asansol Express",
+    "bus_number": "WB-55-A-3312",
+    "operator": "Private",
+    "bus_type": "Non-AC Express",
+    "origin": "Purulia",
+    "destination": "Asansol",
+    "via": "Anara, Raghunathpur, Dishergarh",
+    "departure_time": "08:00",
+    "arrival_time": "10:20",
+    "duration": "2h 20m",
+    "fare": 95,
+    "days_of_week": "Daily",
+    "contact_number": "94340-33120",
+    "status": "Running",
+    "live_location": "Departed Raghunathpur Bus Stand",
+    "stops": [
+      {
+        "stop": "Purulia Bus Stand",
+        "arrival": "08:00",
+        "departure": "08:00",
+        "fare": 0
+      },
+      {
+        "stop": "Anara",
+        "arrival": "08:35",
+        "departure": "08:37",
+        "fare": 30
+      },
+      {
+        "stop": "Raghunathpur",
+        "arrival": "09:05",
+        "departure": "09:10",
+        "fare": 50
+      },
+      {
+        "stop": "Dishergarh",
+        "arrival": "09:50",
+        "departure": "09:52",
+        "fare": 75
+      },
+      {
+        "stop": "Asansol Bus Stand",
+        "arrival": "10:20",
+        "departure": "10:20",
+        "fare": 95
+      }
+    ],
+    "created_at": "2026-12-03 07:37:50",
+    "updated_at": "2026-12-03 07:37:50"
+  },
+  {
+    "id": 12,
+    "bus_name": "Tata–Purulia Steel City Express",
+    "bus_number": "WB-55-T-1905",
+    "operator": "Private",
+    "bus_type": "Non-AC Express",
+    "origin": "Purulia",
+    "destination": "Jamshedpur (Tata)",
+    "via": "Balarampur, Barabhum, Chandil",
+    "departure_time": "08:30",
+    "arrival_time": "11:20",
+    "duration": "2h 50m",
+    "fare": 130,
+    "days_of_week": "Daily",
+    "contact_number": "98322-19050",
+    "status": "Running",
+    "live_location": "Crossing Balarampur Stand",
+    "stops": [
+      {
+        "stop": "Purulia Bus Stand",
+        "arrival": "08:30",
+        "departure": "08:30",
+        "fare": 0
+      },
+      {
+        "stop": "Balarampur",
+        "arrival": "09:15",
+        "departure": "09:20",
+        "fare": 45
+      },
+      {
+        "stop": "Chandil",
+        "arrival": "10:25",
+        "departure": "10:30",
+        "fare": 95
+      },
+      {
+        "stop": "Jamshedpur (Mango)",
+        "arrival": "11:20",
+        "departure": "11:20",
+        "fare": 130
+      }
+    ],
+    "created_at": "2026-12-03 07:37:50",
+    "updated_at": "2026-12-03 07:37:50"
+  },
+  {
+    "id": 8,
+    "bus_name": "Chhau Express (Purulia–Bankura)",
+    "bus_number": "WB-55-L-2091",
+    "operator": "Private",
+    "bus_type": "Ordinary / Local",
+    "origin": "Purulia",
+    "destination": "Bankura",
+    "via": "Ladhurka, Hura, Khatra More",
+    "departure_time": "09:10",
+    "arrival_time": "11:15",
+    "duration": "2h 05m",
+    "fare": 75,
+    "days_of_week": "Daily",
+    "contact_number": "97321-20911",
+    "status": "Running",
+    "live_location": "Passing Hura Bazar",
+    "stops": [
+      {
+        "stop": "Purulia Bus Stand",
+        "arrival": "09:10",
+        "departure": "09:10",
+        "fare": 0
+      },
+      {
+        "stop": "Ladhurka",
+        "arrival": "09:40",
+        "departure": "09:42",
+        "fare": 25
+      },
+      {
+        "stop": "Hura",
+        "arrival": "10:05",
+        "departure": "10:08",
+        "fare": 40
+      },
+      {
+        "stop": "Bankura Gobindanagar",
+        "arrival": "11:15",
+        "departure": "11:15",
+        "fare": 75
+      }
+    ],
+    "created_at": "2026-12-03 07:37:50",
+    "updated_at": "2026-12-03 07:37:50"
+  },
+  {
+    "id": 14,
+    "bus_name": "Ayodhya Pahar Tourist Shuttle",
+    "bus_number": "WB-55-M-0708",
+    "operator": "Private",
+    "bus_type": "Mini Bus",
+    "origin": "Purulia",
+    "destination": "Ayodhya Hills",
+    "via": "Arsha, Sirkabad, Baghmundi",
+    "departure_time": "09:30",
+    "arrival_time": "11:30",
+    "duration": "2h 00m",
+    "fare": 80,
+    "days_of_week": "Daily",
+    "contact_number": "97324-07080",
+    "status": "Running",
+    "live_location": "Climbing Sirkabad Hill Road",
+    "stops": [
+      {
+        "stop": "Purulia Station More",
+        "arrival": "09:30",
+        "departure": "09:30",
+        "fare": 0
+      },
+      {
+        "stop": "Arsha",
+        "arrival": "10:15",
+        "departure": "10:17",
+        "fare": 35
+      },
+      {
+        "stop": "Sirkabad",
+        "arrival": "10:45",
+        "departure": "10:48",
+        "fare": 55
+      },
+      {
+        "stop": "Ayodhya Hills Top",
+        "arrival": "11:30",
+        "departure": "11:30",
+        "fare": 80
+      }
+    ],
+    "created_at": "2026-12-03 07:37:50",
+    "updated_at": "2026-12-03 07:37:50"
+  },
+  {
+    "id": 16,
+    "bus_name": "SBSTC Purulia–Durgapur Fast",
+    "bus_number": "WB-55-SB-214",
+    "operator": "SBSTC",
+    "bus_type": "AC Seater",
+    "origin": "Purulia",
+    "destination": "Durgapur",
+    "via": "Raghunathpur, Mejia, Raniganj",
+    "departure_time": "10:30",
+    "arrival_time": "13:30",
+    "duration": "3h 00m",
+    "fare": 195,
+    "days_of_week": "Mon,Tue,Wed,Thu,Fri,Sat",
+    "contact_number": "03252-222410",
+    "status": "On Time",
+    "live_location": "Preparing at Purulia SBSTC Depot",
+    "stops": [
+      {
+        "stop": "Purulia Bus Stand",
+        "arrival": "10:30",
+        "departure": "10:30",
+        "fare": 0
+      },
+      {
+        "stop": "Raghunathpur",
+        "arrival": "11:25",
+        "departure": "11:30",
+        "fare": 70
+      },
+      {
+        "stop": "Raniganj",
+        "arrival": "12:40",
+        "departure": "12:45",
+        "fare": 145
+      },
+      {
+        "stop": "Durgapur (City Centre)",
+        "arrival": "13:30",
+        "departure": "13:30",
+        "fare": 195
+      }
+    ],
+    "created_at": "2026-12-03 07:37:50",
+    "updated_at": "2026-12-03 07:37:50"
+  },
+  {
+    "id": 4,
+    "bus_name": "SBSTC Kolkata–Purulia Afternoon Return",
+    "bus_number": "WB-55-SB-102",
+    "operator": "SBSTC",
+    "bus_type": "Non-AC Express",
+    "origin": "Kolkata (Esplanade)",
+    "destination": "Purulia",
+    "via": "Dankuni, Durgapur, Bankura, Hura",
+    "departure_time": "13:30",
+    "arrival_time": "20:15",
+    "duration": "6h 45m",
+    "fare": 265,
+    "days_of_week": "Daily",
+    "contact_number": "03252-222410",
+    "status": "On Time",
+    "live_location": "Boarding at Esplanade SBSTC Terminus",
+    "stops": [
+      {
+        "stop": "Kolkata (Esplanade)",
+        "arrival": "13:30",
+        "departure": "13:30",
+        "fare": 0
+      },
+      {
+        "stop": "Dankuni",
+        "arrival": "14:20",
+        "departure": "14:22",
+        "fare": 40
+      },
+      {
+        "stop": "Durgapur",
+        "arrival": "16:50",
+        "departure": "17:00",
+        "fare": 130
+      },
+      {
+        "stop": "Bankura",
+        "arrival": "18:25",
+        "departure": "18:35",
+        "fare": 195
+      },
+      {
+        "stop": "Hura",
+        "arrival": "19:30",
+        "departure": "19:32",
+        "fare": 235
+      },
+      {
+        "stop": "Purulia Bus Stand",
+        "arrival": "20:15",
+        "departure": "20:15",
+        "fare": 265
+      }
+    ],
+    "created_at": "2026-12-03 07:37:50",
+    "updated_at": "2026-12-03 07:37:50"
+  },
+  {
+    "id": 11,
+    "bus_name": "Ranchi–Purulia Afternoon Express",
+    "bus_number": "JH-01-DL-8841",
+    "operator": "Private",
+    "bus_type": "Non-AC Express",
+    "origin": "Ranchi",
+    "destination": "Purulia",
+    "via": "Silli, Muri, Jhalda, Kotshila",
+    "departure_time": "14:00",
+    "arrival_time": "17:30",
+    "duration": "3h 30m",
+    "fare": 170,
+    "days_of_week": "Daily",
+    "contact_number": "94311-88402",
+    "status": "On Time",
+    "live_location": "At Ranchi Khadgarha Stand",
+    "stops": [
+      {
+        "stop": "Ranchi (Khadgarha)",
+        "arrival": "14:00",
+        "departure": "14:00",
+        "fare": 0
+      },
+      {
+        "stop": "Muri",
+        "arrival": "15:35",
+        "departure": "15:40",
+        "fare": 85
+      },
+      {
+        "stop": "Jhalda",
+        "arrival": "16:15",
+        "departure": "16:20",
+        "fare": 115
+      },
+      {
+        "stop": "Kotshila",
+        "arrival": "16:50",
+        "departure": "16:52",
+        "fare": 135
+      },
+      {
+        "stop": "Purulia Bus Stand",
+        "arrival": "17:30",
+        "departure": "17:30",
+        "fare": 170
+      }
+    ],
+    "created_at": "2026-12-03 07:37:50",
+    "updated_at": "2026-12-03 07:37:50"
+  },
+  {
+    "id": 7,
+    "bus_name": "Asansol–Purulia Midday Connect",
+    "bus_number": "WB-38-B-6104",
+    "operator": "Private",
+    "bus_type": "Non-AC Express",
+    "origin": "Asansol",
+    "destination": "Purulia",
+    "via": "Barakar, Raghunathpur, Para",
+    "departure_time": "14:15",
+    "arrival_time": "16:40",
+    "duration": "2h 25m",
+    "fare": 95,
+    "days_of_week": "Daily",
+    "contact_number": "94342-61044",
+    "status": "On Time",
+    "live_location": "At Asansol City Bus Terminus",
+    "stops": [
+      {
+        "stop": "Asansol Bus Stand",
+        "arrival": "14:15",
+        "departure": "14:15",
+        "fare": 0
+      },
+      {
+        "stop": "Barakar",
+        "arrival": "14:45",
+        "departure": "14:48",
+        "fare": 30
+      },
+      {
+        "stop": "Raghunathpur",
+        "arrival": "15:30",
+        "departure": "15:35",
+        "fare": 55
+      },
+      {
+        "stop": "Para",
+        "arrival": "16:05",
+        "departure": "16:07",
+        "fare": 75
+      },
+      {
+        "stop": "Purulia Bus Stand",
+        "arrival": "16:40",
+        "departure": "16:40",
+        "fare": 95
+      }
+    ],
+    "created_at": "2026-12-03 07:37:50",
+    "updated_at": "2026-12-03 07:37:50"
+  },
+  {
+    "id": 13,
+    "bus_name": "Jamshedpur–Purulia Return Link",
+    "bus_number": "JH-05-AT-3029",
+    "operator": "Private",
+    "bus_type": "Non-AC Express",
+    "origin": "Jamshedpur (Tata)",
+    "destination": "Purulia",
+    "via": "Chandil, Balarampur",
+    "departure_time": "15:10",
+    "arrival_time": "18:00",
+    "duration": "2h 50m",
+    "fare": 130,
+    "days_of_week": "Daily",
+    "contact_number": "94313-30291",
+    "status": "On Time",
+    "live_location": "At Mango Bus Stand Jamshedpur",
+    "stops": [
+      {
+        "stop": "Jamshedpur (Mango)",
+        "arrival": "15:10",
+        "departure": "15:10",
+        "fare": 0
+      },
+      {
+        "stop": "Chandil",
+        "arrival": "15:55",
+        "departure": "16:00",
+        "fare": 45
+      },
+      {
+        "stop": "Balarampur",
+        "arrival": "17:05",
+        "departure": "17:10",
+        "fare": 90
+      },
+      {
+        "stop": "Purulia Bus Stand",
+        "arrival": "18:00",
+        "departure": "18:00",
+        "fare": 130
+      }
+    ],
+    "created_at": "2026-12-03 07:37:50",
+    "updated_at": "2026-12-03 07:37:50"
+  },
+  {
+    "id": 15,
+    "bus_name": "Ayodhya Hills–Purulia Down Shuttle",
+    "bus_number": "WB-55-M-0709",
+    "operator": "Private",
+    "bus_type": "Mini Bus",
+    "origin": "Ayodhya Hills",
+    "destination": "Purulia",
+    "via": "Baghmundi, Sirkabad, Arsha",
+    "departure_time": "15:45",
+    "arrival_time": "17:45",
+    "duration": "2h 00m",
+    "fare": 80,
+    "days_of_week": "Daily",
+    "contact_number": "97324-07080",
+    "status": "On Time",
+    "live_location": "Waiting at Ayodhya Hills Upper Dam",
+    "stops": [
+      {
+        "stop": "Ayodhya Hills Top",
+        "arrival": "15:45",
+        "departure": "15:45",
+        "fare": 0
+      },
+      {
+        "stop": "Sirkabad",
+        "arrival": "16:25",
+        "departure": "16:28",
+        "fare": 30
+      },
+      {
+        "stop": "Arsha",
+        "arrival": "16:58",
+        "departure": "17:00",
+        "fare": 50
+      },
+      {
+        "stop": "Purulia Bus Stand",
+        "arrival": "17:45",
+        "departure": "17:45",
+        "fare": 80
+      }
+    ],
+    "created_at": "2026-12-03 07:37:50",
+    "updated_at": "2026-12-03 07:37:50"
+  },
+  {
+    "id": 9,
+    "bus_name": "Bankura–Purulia Evening Local",
+    "bus_number": "WB-67-A-5518",
+    "operator": "Private",
+    "bus_type": "Ordinary / Local",
+    "origin": "Bankura",
+    "destination": "Purulia",
+    "via": "Hura, Ladhurka",
+    "departure_time": "16:30",
+    "arrival_time": "18:35",
+    "duration": "2h 05m",
+    "fare": 75,
+    "days_of_week": "Daily",
+    "contact_number": "97320-55182",
+    "status": "On Time",
+    "live_location": "Parked at Bankura Gobindanagar Stand",
+    "stops": [
+      {
+        "stop": "Bankura Gobindanagar",
+        "arrival": "16:30",
+        "departure": "16:30",
+        "fare": 0
+      },
+      {
+        "stop": "Hura",
+        "arrival": "17:35",
+        "departure": "17:38",
+        "fare": 40
+      },
+      {
+        "stop": "Ladhurka",
+        "arrival": "18:02",
+        "departure": "18:04",
+        "fare": 55
+      },
+      {
+        "stop": "Purulia Bus Stand",
+        "arrival": "18:35",
+        "departure": "18:35",
+        "fare": 75
+      }
+    ],
+    "created_at": "2026-12-03 07:37:50",
+    "updated_at": "2026-12-03 07:37:50"
+  },
+  {
+    "id": 18,
+    "bus_name": "North Bengal Purulia–Siliguri Night Rocket",
+    "bus_number": "WB-55-NB-901",
+    "operator": "NBSTC",
+    "bus_type": "AC Sleeper",
+    "origin": "Purulia",
+    "destination": "Siliguri",
+    "via": "Asansol, Siuri, Malda, Raiganj",
+    "departure_time": "18:00",
+    "arrival_time": "07:30",
+    "duration": "13h 30m",
+    "fare": 920,
+    "days_of_week": "Tue,Thu,Sat,Sun",
+    "contact_number": "03252-223100",
+    "status": "Scheduled",
+    "live_location": "Night Long-Distance — Departs Bay 1 at 18:00",
+    "stops": [
+      {
+        "stop": "Purulia Bus Stand",
+        "arrival": "18:00",
+        "departure": "18:00",
+        "fare": 0
+      },
+      {
+        "stop": "Asansol",
+        "arrival": "20:15",
+        "departure": "20:30",
+        "fare": 180
+      },
+      {
+        "stop": "Siuri",
+        "arrival": "22:10",
+        "departure": "22:20",
+        "fare": 340
+      },
+      {
+        "stop": "Malda",
+        "arrival": "02:00",
+        "departure": "02:15",
+        "fare": 620
+      },
+      {
+        "stop": "Siliguri (Tenzing Norgay)",
+        "arrival": "07:30",
+        "departure": "07:30",
+        "fare": 920
+      }
+    ],
+    "created_at": "2026-12-03 07:37:50",
+    "updated_at": "2026-12-03 07:37:50"
+  },
+  {
+    "id": 3,
+    "bus_name": "Maa Tarini Overnight Sleeper",
+    "bus_number": "WB-55-C-7810",
+    "operator": "Private",
+    "bus_type": "AC Sleeper",
+    "origin": "Purulia",
+    "destination": "Kolkata (Karunamoyee)",
+    "via": "Raghunathpur, Asansol, Durgapur, Airport",
+    "departure_time": "21:45",
+    "arrival_time": "05:00",
+    "duration": "7h 15m",
+    "fare": 680,
+    "days_of_week": "Daily",
+    "contact_number": "94341-78102",
+    "status": "Scheduled",
+    "live_location": "Night Coach — Reporting 21:15 at Ranchi More",
+    "stops": [
+      {
+        "stop": "Purulia (Ranchi More)",
+        "arrival": "21:45",
+        "departure": "21:45",
+        "fare": 0
+      },
+      {
+        "stop": "Raghunathpur",
+        "arrival": "22:35",
+        "departure": "22:40",
+        "fare": 90
+      },
+      {
+        "stop": "Asansol",
+        "arrival": "23:30",
+        "departure": "23:40",
+        "fare": 190
+      },
+      {
+        "stop": "Durgapur",
+        "arrival": "00:35",
+        "departure": "00:45",
+        "fare": 290
+      },
+      {
+        "stop": "Kolkata Airport",
+        "arrival": "04:20",
+        "departure": "04:25",
+        "fare": 640
+      },
+      {
+        "stop": "Kolkata (Karunamoyee)",
+        "arrival": "05:00",
+        "departure": "05:00",
+        "fare": 680
+      }
+    ],
+    "created_at": "2026-12-03 07:37:50",
+    "updated_at": "2026-12-03 07:37:50"
+  }
+]
